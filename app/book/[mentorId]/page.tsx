@@ -434,7 +434,7 @@ export default function BookMentorPage() {
                             handleApplyCoupon();
                           }
                         }}
-                        placeholder="e.g. TESTFREE"
+                        placeholder="Enter coupon code"
                         className="flex-1 px-3.5 py-2 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-[var(--hairline)] focus:border-zinc-500 focus:outline-none uppercase font-mono tracking-wider text-[var(--fg)]"
                       />
                       <button
@@ -470,25 +470,6 @@ export default function BookMentorPage() {
                     <p className="text-[11px] text-red-500 font-medium mt-0.5">{couponError}</p>
                   )}
 
-                  {!appliedCoupon && (
-                    <div className="flex items-center gap-1.5 text-[11px] text-[var(--muted)] mt-0.5">
-                      <Tag className="w-3 h-3 text-amber-500 shrink-0" />
-                      <span>
-                        Testing? Use code{" "}
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setCouponInput("TESTFREE");
-                            handleApplyCoupon("TESTFREE");
-                          }}
-                          className="font-mono font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
-                        >
-                          TESTFREE
-                        </button>{" "}
-                        for 100% off.
-                      </span>
-                    </div>
-                  )}
                 </div>
 
                 {/* ─── Price Breakdown ─── */}
